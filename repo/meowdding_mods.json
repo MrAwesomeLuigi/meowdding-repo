@@ -38,5 +38,20 @@
     "modrinth_slug": "qESHWJ0N",
     "github_repo": "meowdding/skyblock-rpc",
     "icon": "https://raw.githubusercontent.com/meowdding/skyblock-rpc/refs/heads/master/src/main/resources/assets/skyblockrpc/logo/logo_sky.png"
-  }
+  },
+  {
+    "name": "Catharsis",
+    "mod_id": "catharsis",
+    "modrinth_slug": "fc4wBpRx",
+    "github_repo": "meowdding/catharsis",
+    "icon": "https://raw.githubusercontent.com/meowdding/catharsis/refs/heads/main/src/main/resources/assets/catharsis/icon.png"
+  },
+  {
+    "name": "Iconographic",
+    "mod_id": "iconographic",
+    "config_id": "iconographic",
+    "modrinth_slug": "jrPpQCNN",
+    "github_repo": "meowdding/iconographic",
+    "icon": "https://raw.githubusercontent.com/meowdding/iconographic/refs/heads/master/src/main/resources/assets/iconographic/icon.png"
+  },
 ]
