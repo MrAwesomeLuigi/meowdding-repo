@@ -1,2 +1,3 @@
 {
+  "ItemAbility.abilityRegex": "(?<name>.*Ability: .+?)\\s+(?!EX|ME|SMASH|HEAD)(?<key>[A-Z ]+)$"
 }
