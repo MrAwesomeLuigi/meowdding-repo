@@ -1,10 +1,5 @@
 {
-    "EventMining.mineshaftFortunateFreezingRegex": "Event Bonus: \\+\\d+.",
-    "EventDungeons.m7dragonsRegex": "No Alive Dragons|- [\\w\\s]+Dragon [\\w,.]+.",
-    "EventDungeons.f3guardianRegex": " - (?:Healthy|Reinforced|Laser|Chaos) [\\w,.]*.",
-    "EventMagmaBoss.healthBarRegex": "(?:\\d+(?:\\.\\d)?M|\\d+k)/10M.",
-    "EventDamage.hpRegex": "(?:Protector|Dragon) HP: [\\d,.]* .",
-    "PurseElement.purseRegex": "(?:Purse|Piggy): [\\d,.]+.*",
+    "EventMagmaBoss.healthBarRegex": "[\\d.]+[kM]?/10M❤",
     "UnknownLinesHandler.brokenLinesRegexes": [
       "^Traveling Zoo .*",
       "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
