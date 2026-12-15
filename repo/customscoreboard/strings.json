@@ -9,5 +9,6 @@
       "^Traveling Zoo .*",
       "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
       " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?"
-    ]
+    ],
+    "BroodmotherEvent.broodmotherRegex": " ?Broodmother: (?<state>.*)"
 }
