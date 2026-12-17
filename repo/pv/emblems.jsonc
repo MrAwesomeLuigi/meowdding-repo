@@ -880,7 +880,7 @@
         }
     },
     {
-        "id": "SPARKLING_CRITTER_MASTER_CATCHER", // U
+        "id": "DIAMOND_SPARKLING_CRITTER_CATCHER",
         "family": "ACHIEVEMENT",
         "name": "Sparkling Critter Master Catcher",
         "icon": {
