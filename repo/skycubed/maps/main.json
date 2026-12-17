@@ -8,40 +8,6 @@
     "bottomY": 204,
     "pois": [
       {
-        "enabled": {
-          "conditions": [
-            {
-              "season": "EARLY_WINTER",
-              "condition": "season"
-            },
-            {
-              "season": "WINTER",
-              "condition": "season"
-            },
-            {
-              "season": "LATE_WINTER",
-              "condition": "season"
-            }
-          ],
-          "condition": "or"
-        },
-        "poi": {
-          "tooltip": [
-            "<green>Jerry's Workshop</green>",
-            "",
-            "<yellow>Click to Warp!</yellow>"
-          ],
-          "pos": {
-            "x": -2,
-            "y": -1,
-            "z": -46
-          },
-          "destination": "workshop",
-          "type": "portal"
-        },
-        "type": "conditional"
-      },
-      {
         "texture": "http://textures.minecraft.net/texture/cd654531816ec7200a6a461d7a03c2dadf31f449a591c85f3b31cb2a83dd7366",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
         "name": "Clerk Seraphine",
@@ -450,70 +416,6 @@
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/b35cb38b86c4ebb637fc02d37f73dfbfeb17f46267d819b3828add469d93e39a",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<blue>Fisherwoman Enid</blue>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 42,
-          "y": 70,
-          "z": -22
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/94f9077b2657e4d8e799be1a0fbc1bbf76643212864f125af408fa294479ef5a",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Karis",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 66,
-          "y": 81,
-          "z": -59
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/db5647f93fd8e1da9cdb151dd9bdf4f48bb59a1d11748f1918c136c86804b2",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<gold>Alda</gold>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 71,
-          "y": 80,
-          "z": -59
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/fce6604157fc4ab5591e4bcf507a749918ee9c41e357d47376e0ee7342074c90",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Alchemist",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 81,
-          "y": 72,
-          "z": -90
-        },
-        "type": "npc"
-      },
-      {
         "texture": "http://textures.minecraft.net/texture/83903844873998fdca8f95c23b06e1095494fdff2cf33824a5c560e4654274fc",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
         "name": "Farm Merchant",
@@ -882,72 +784,6 @@
         "type": "npc"
       },
       {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/ad265b004b410052ff15bc09ac8c48e8ef0ca9aa66f37b44644175667f14f606",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "<red>Malik</red>",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": -80,
-            "y": 56,
-            "z": -119
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/9b56895b9659896ad647f58599238af532d46db9c1b0389b8bbeb70999dab33d",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "<aqua>Mort</aqua>",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": -88,
-            "y": 55,
-            "z": -128
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/fc57e3398daeb32d8d82a3394f9381de2a57f643896ede0db9a656a7068c789",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "<red>Ophelia</red>",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": -85,
-            "y": 55,
-            "z": -139
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
         "texture": "http://textures.minecraft.net/texture/92396b0ad352b2531139c9dc4cef9a32350c7cc14ed7bcfc5185ce15a7a7d5eb",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
         "name": "<gray>Pat</gray>",
@@ -1300,448 +1136,6 @@
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/4945d06438f7fff291ccd15b156e3fb872bc25cd8e22a5f765c703eb339f8",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Marco",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 91,
-          "y": 76,
-          "z": 4
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/6742e9341f64774c5f9da6cfd4a44cf2497bc124b2d47473ac7b85251d489787",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Gwynnie</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 117,
-          "y": 71,
-          "z": -25
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/a675f071efb0cf27bf16081e3f82f9b5f8ae88eca9ee9523b6216e617f6f45c9",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<dark_blue>Fisherman Gerald</dark_blue>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 119,
-          "y": 71,
-          "z": -32
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/7dfa07fd1244eb8945f4ededd00426750b77ef5dfbaf03ed775633459ece415a",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Plumber Joe",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 124,
-          "y": 74,
-          "z": -38
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/52c4ee0479b901f177c286895da310a806dfe897c9a8678b9de88abbb1bff4b1",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Fishing Merchant</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 113,
-          "y": 71,
-          "z": -44
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/4c4eaf9939e5c0d964cffc953e35c12106cfed9d5ab0cee15b69a162a270407",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<light_purple>Angler Angus</light_purple>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 126,
-          "y": 70,
-          "z": -67
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/d6e3756d8cfac54055bcd5525d2a3abefe6cef77924f8a99846bea2feff76114",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Gavin</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 148,
-          "y": 70,
-          "z": -59
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/371c44ad407c021737ad78907b5068d7bcc0c658b2a2fbabf01706563bd9447d",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<gold>Captain Baha</gold>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 163,
-          "y": 69,
-          "z": -65
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/e9e23be7f04556fa33351a4c771a3f05f4a6d27de413a36d0230c61f71698799",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Guy",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 52,
-          "y": 78,
-          "z": 21
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/287934bdd9df2705b251bb997e029b18c1e94df12992b8107e74497b205ca7e8",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Bro</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 58,
-          "y": 70,
-          "z": 6
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/bc0cc67e79c228e541e68aeb1d81ed7af51166622ad4db9417d7a29d1b89af95",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<light_purple>Coach Rabbit</light_purple>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 64,
-          "y": 68,
-          "z": 4
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/a982825c01b658f348a099b4579029a180d2e415183951b2e6e5e27257df4254",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Cousin</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 70,
-          "y": 68,
-          "z": 5
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/35ca98bede3865dd1205e4d091036cd9dc36791b83ea4e0ff4a99ad61b71e898",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Dog</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 64,
-          "y": 68,
-          "z": 11
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/d6eb2d85ee8e3af1c2ec934beb70a39c5e766b23bdab63210bd2aacd73cbbfc8",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Granny</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 59,
-          "y": 68,
-          "z": 11
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/a865176723a0b9ee2916180a55a04cccb7704ad1f31fdf3e9d89c798f6802e6b",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Uncle</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 78,
-          "y": 65,
-          "z": 10
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/57cab0c34d7ddcf72db56ff36f2883f554cff76eb5d3b3e0562338036c976043",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Daddy</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 77,
-          "y": 65,
-          "z": 14
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/fd076e0e3d4072d0fffee0a87a5d726fc34b2bcec38c264fb9b67871a8ead633",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Rabbit Sis</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 69,
-          "y": 68,
-          "z": 13
-        },
-        "type": "npc"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/2ed4fb341e2540a551f20d0fd6023a3480dab3a60b49f3827e87adf55b20474f",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 65,
-            "y": 57,
-            "z": 1
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/6633f1e8da8bff44b91744dd59c3ce28104b3f8914d9e92efa2d25f2f9a75788",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<red>Rabbit Security</red>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 66,
-          "y": 57,
-          "z": 8
-        },
-        "type": "npc"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/2ed4fb341e2540a551f20d0fd6023a3480dab3a60b49f3827e87adf55b20474f",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 52,
-            "y": 57,
-            "z": 12
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/48945a50b25ed9c03f3b29fd54c24591e1cbf18cec1229184f267479dd06196a",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 52,
-            "y": 57,
-            "z": 14
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/2ed4fb341e2540a551f20d0fd6023a3480dab3a60b49f3827e87adf55b20474f",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 52,
-            "y": 57,
-            "z": 16
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/48945a50b25ed9c03f3b29fd54c24591e1cbf18cec1229184f267479dd06196a",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 60,
-            "y": 57,
-            "z": 16
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/97c794079bd57e0efb42cf793ad39eda71a8f2eb3d870a907e72b18390aff9b2",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 60,
-            "y": 57,
-            "z": 14
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
-        "significant": {
-          "condition": "false"
-        },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/9bdfef77476896b940deb7b609c7167cac3be33166e2422c6be2a30fece903ab",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Finance Rabbit",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": 60,
-            "y": 57,
-            "z": 12
-          },
-          "type": "npc"
-        },
-        "type": "conditional"
-      },
-      {
         "texture": "http://textures.minecraft.net/texture/4a3ff897d3287af820a1f24004340e3af6257dc5f8dc0f8d2f9dbebdc53e366b",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
         "name": "<dark_purple>The Handler</dark_purple>",
@@ -1850,22 +1244,6 @@
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/a898ad58d3664cfacf1bf11aad9f513d25a8b9bb91a77382b32c10b7d0a4bc9b",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Scoop",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 5,
-          "y": 180,
-          "z": 57
-        },
-        "type": "npc"
-      },
-      {
         "texture": "http://textures.minecraft.net/texture/eedd8f16b202c42b3b5ad457d436cc639952107e361ab1e61b91689e40c78be7",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
         "name": "Bartender",
@@ -1882,26 +1260,388 @@
         "type": "npc"
       },
       {
-        "significant": {
-          "condition": "false"
+        "texture": "http://textures.minecraft.net/texture/a30357e1f2957519258314b458dc9c39e8d7b7d8ba77e9e646a7d5b9945cb7fd",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Professor Wynd",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 3,
+          "y": 180,
+          "z": 61
         },
-        "poi": {
-          "texture": "http://textures.minecraft.net/texture/eedd8f16b202c42b3b5ad457d436cc639952107e361ab1e61b91689e40c78be7",
-          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-          "name": "Bartender",
-          "tooltip": [
-            "$name",
-            "",
-            "<gray><bold>Click to view wiki!</bold></gray>"
-          ],
-          "position": {
-            "x": -74,
-            "y": 73,
-            "z": -124
-          },
-          "type": "npc"
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/a898ad58d3664cfacf1bf11aad9f513d25a8b9bb91a77382b32c10b7d0a4bc9b",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Scoop",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -53,
+          "y": 169,
+          "z": 71
         },
-        "type": "conditional"
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/b35cb38b86c4ebb637fc02d37f73dfbfeb17f46267d819b3828add469d93e39a",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Fisherwoman Enid",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 42,
+          "y": 70,
+          "z": -23
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/a675f071efb0cf27bf16081e3f82f9b5f8ae88eca9ee9523b6216e617f6f45c9",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Fisherman Gerald",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 72,
+          "y": 67,
+          "z": -32
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/52c4ee0479b901f177c286895da310a806dfe897c9a8678b9de88abbb1bff4b1",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Fishing Merchant",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 96,
+          "y": 68,
+          "z": -46
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/4c4eaf9939e5c0d964cffc953e35c12106cfed9d5ab0cee15b69a162a270407",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Angler Angus",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 89,
+          "y": 68,
+          "z": -48
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/c81c77d4f9516b80d0f93f3cff94da89965a618b019bb241facb8fc4e1599cab",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Angler Marvin",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 103,
+          "y": 68,
+          "z": -36
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/d6e3756d8cfac54055bcd5525d2a3abefe6cef77924f8a99846bea2feff76114",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Gavin",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 100,
+          "y": 64,
+          "z": -56
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/6742e9341f64774c5f9da6cfd4a44cf2497bc124b2d47473ac7b85251d489787",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Gwynnie",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 126,
+          "y": 69,
+          "z": -44
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/7dfa07fd1244eb8945f4ededd00426750b77ef5dfbaf03ed775633459ece415a",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Plumber Joe",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 128,
+          "y": 69,
+          "z": -62
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/371c44ad407c021737ad78907b5068d7bcc0c658b2a2fbabf01706563bd9447d",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<gold>>Baha",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 113,
+          "y": 68,
+          "z": -31
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/fce6604157fc4ab5591e4bcf507a749918ee9c41e357d47376e0ee7342074c90",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Alchemist",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 92,
+          "y": 76,
+          "z": -3
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/4945d06438f7fff291ccd15b156e3fb872bc25cd8e22a5f765c703eb339f8",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Marco",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 97,
+          "y": 75,
+          "z": 39
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/9f507b078274ce147565fbf166b882eb43ad6a4d93ae16018ad9b00a2ea4a08f",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<pink>Susan",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -1,
+          "y": 79,
+          "z": 26
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/94f9077b2657e4d8e799be1a0fbc1bbf76643212864f125af408fa294479ef5a",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Karis",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 61,
+          "y": 81,
+          "z": -59
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/db5647f93fd8e1da9cdb151dd9bdf4f48bb59a1d11748f1918c136c86804b2",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<gold>Alda",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 66,
+          "y": 80,
+          "z": -59
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/4d4e9d2a8c88d0efd750e852732ba05fa3f302e204e2bdc88dad605e2557e2a6",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Anita",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 82,
+          "y": 72,
+          "z": -89
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/7b8bb1b48f4babc67ce39547208fdbed722ca598cdf30681e367c6247cab1918",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Jacob",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 83,
+          "y": 72,
+          "z": -96
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/4346bd5b7cb07a24f2716aa90bbed6d88b19a88d6364d09b39c7850619635b04",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Feast Chef Ted",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 48,
+          "y": 73,
+          "z": -121
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/d93d9636aa9556acf4be2cc58d93ff0b532e68098f80a7dc151a0f1d16b8e5f8",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Lazy Miner",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 4,
+          "y": 62,
+          "z": -119
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/e1485a6118a943a2ea01217ce6f8f713bf567d491ad6db17ea1ed3ef196c3849",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Smelter Sienna",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -3,
+          "y": 64,
+          "z": -188
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/ad265b004b410052ff15bc09ac8c48e8ef0ca9aa66f37b44644175667f14f606",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<red>Malik",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -108,
+          "y": 32,
+          "z": -122
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/9b56895b9659896ad647f58599238af532d46db9c1b0389b8bbeb70999dab33d",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<aqua>Mort",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -100,
+          "y": 31,
+          "z": -124
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/fc57e3398daeb32d8d82a3394f9381de2a57f643896ede0db9a656a7068c789",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<red>Ophelia",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -93,
+          "y": 31,
+          "z": -121
+        },
+        "type": "npc"
       }
     ]
   },
@@ -4076,26 +3816,134 @@
           "<yellow>Click to Warp!</yellow>"
         ],
         "pos": {
-          "x": -4,
-          "y": 74,
-          "z": -269
+          "x": -7,
+          "y": 71,
+          "z": -240
         },
         "destination": "gold",
         "type": "portal"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/37ca0ff17936be33eaa317624db4744fc3f292e612357858453258e4f9e7ca79",
+        "texture": "http://textures.minecraft.net/texture/1416dd21c149b2f2a835f7cf22f2b2795c40213fbba8e855a531926a9b1fcd8b",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Gold Forger",
+        "name": "<gold>Golemsmith Gabriel",
         "tooltip": [
           "$name",
           "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
+          "§7§lClick to view wiki!"
         ],
         "position": {
-          "x": -27,
-          "y": 74,
-          "z": -294
+          "x": -10,
+          "y": 71,
+          "z": -244
+        },
+        "type": "npc"
+      },
+      {
+        "significant": {
+          "condition": "false"
+        },
+        "poi": {
+          "texture": "http://textures.minecraft.net/texture/4a2c7277b358781c7bbd7b070f7f22ac09b7e55193c0ab8800fbc0d624368e68",
+          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+          "name": "Assistent Smith",
+          "tooltip": [
+            "$name",
+            "",
+            "§7§lClick to view wiki!"
+          ],
+          "position": {
+            "x": 10,
+            "y": 79,
+            "z": -255
+          },
+          "type": "npc"
+        },
+        "type": "conditional"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/c926846f34d9bc44397fda918ad268616cf4d837a7d079b86e5917032a0e984a",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Banker John",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 18,
+          "y": 70,
+          "z": -257
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/93c5a95f8775fc9ad9a570da8672382ffa0ee888df11af418d48cadbdd0fcfce",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Thomas Pickson Jr.",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -3,
+          "y": 68,
+          "z": -265
+        },
+        "type": "npc"
+      },
+      {
+        "significant": {
+          "condition": "false"
+        },
+        "poi": {
+          "texture": "http://textures.minecraft.net/texture/1cc0a2cc36f1b2b7e3ed78fe9e9cb5917034d192d7a43ec124258dd3b55f4aeb",
+          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+          "name": "Crafter Carrie",
+          "tooltip": [
+            "$name",
+            "",
+            "§7§lClick to view wiki!"
+          ],
+          "position": {
+            "x": -6,
+            "y": 68,
+            "z": -269
+          },
+          "type": "npc"
+        },
+        "type": "conditional"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/aefeb2e01c494f5ff6489593895cf00621b072bf430d00cde98f80aff72b4777",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Blacksmith William",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 14,
+          "y": 69,
+          "z": -266
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/5d2609a28ffb28e9ef35ae0a88dae00d63a31be87b7643be20e5136145a4849d",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "<gray>Old Man Limestone",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 23,
+          "y": 67,
+          "z": -282
         },
         "type": "npc"
       },
@@ -4106,118 +3954,148 @@
         "tooltip": [
           "$name",
           "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
+          "§7§lClick to view wiki!"
         ],
         "position": {
-          "x": -20,
-          "y": 78,
-          "z": -325
+          "x": -3,
+          "y": 76,
+          "z": -272
         },
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/d93d9636aa9556acf4be2cc58d93ff0b532e68098f80a7dc151a0f1d16b8e5f8",
+        "texture": "http://textures.minecraft.net/texture/16422de08848952d1cbead66bbbad6f07191bdcc952f3d1036aeb0c22938f39b",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Lazy Miner",
+        "name": "Cole",
         "tooltip": [
           "$name",
           "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
+          "§7§lClick to view wiki!"
         ],
         "position": {
-          "x": -11,
-          "y": 78,
-          "z": -337
+          "x": -15,
+          "y": 79,
+          "z": -278
         },
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/661e1a3a94bf22caf2825b2f1676cad37a164e4774f278376f7293b431434f18",
+        "texture": "http://textures.minecraft.net/texture/e687e836dac48966f474e62692a6ec53fe9932c4946f22aedfd67f8a17b72857",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Iron Forger",
+        "name": "<red>Copper Forger",
         "tooltip": [
           "$name",
           "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
+          "§7§lClick to view wiki!"
         ],
         "position": {
-          "x": -1,
-          "y": 75,
-          "z": -307
+          "x": -65,
+          "y": 74,
+          "z": -274
         },
         "type": "npc"
       },
       {
-        "texture": "http://textures.minecraft.net/texture/7dfa07fd1244eb8945f4ededd00426750b77ef5dfbaf03ed775633459ece415a",
+        "texture": "http://textures.minecraft.net/texture/17865b460437ce8a8bbf9f9cdf302c1b56edeae98e6070064bdd0120ae2827b3",
         "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Blacksmith",
+        "name": "Voidfisher Victor",
         "tooltip": [
           "$name",
           "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
+          "§7§lClick to view wiki!"
         ],
         "position": {
-          "x": -39,
-          "y": 77,
-          "z": -299
+          "x": -22,
+          "y": 69,
+          "z": -282
         },
         "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/fb26b14e8b77b60f98b3802104935ffedfcdc26f56f78fb46b0f949381e028c8",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Golemsmith Gertrude",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": 10,
+          "y": 68,
+          "z": -292
+        },
+        "type": "npc"
+      },
+      {
+        "texture": "http://textures.minecraft.net/texture/15b1b17dfd86718ff4adb41b8d4fd4a368b10376ae7f95bb0c01d99117d85aa2",
+        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+        "name": "Novice Normandy",
+        "tooltip": [
+          "$name",
+          "",
+          "§7§lClick to view wiki!"
+        ],
+        "position": {
+          "x": -6,
+          "y": 55,
+          "z": -304
+        },
+        "type": "npc"
+      },
+      {
+        "significant": {
+          "condition": "false"
+        },
+        "poi": {
+          "texture": "http://textures.minecraft.net/texture/53c24e11bbe2a80f61784e5d1dc5bca64179163f0a92ccac5418719c03449c1a",
+          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+          "name": "Scrapin' Sally",
+          "tooltip": [
+            "$name",
+            "",
+            "§7§lClick to view wiki!"
+          ],
+          "position": {
+            "x": -12,
+            "y": 98,
+            "z": -292
+          },
+          "type": "npc"
+        },
+        "type": "conditional"
+      },
+      {
+        "significant": {
+          "condition": "false"
+        },
+        "poi": {
+          "texture": "http://textures.minecraft.net/texture/a141b162333c3d3e80e7f529f1789493bb56cde23039099ce35d7f0e50d27b8f",
+          "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
+          "name": "Waxin' Wally",
+          "tooltip": [
+            "$name",
+            "",
+            "§7§lClick to view wiki!"
+          ],
+          "position": {
+            "x": 9,
+            "y": 103,
+            "z": -312
+          },
+          "type": "npc"
+        },
+        "type": "conditional"
       }
     ]
   },
   {
     "island": "DEEP_CAVERNS",
     "default": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns.png",
-    "images": [
-      {
-        "condition": {
-          "position": "y < 20",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_obsidian_sanctuary.png"
-      },
-      {
-        "condition": {
-          "position": "y < 42",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_diamond_reserve.png"
-      },
-      {
-        "condition": {
-          "position": "y < 72",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_slimehill.png"
-      },
-      {
-        "condition": {
-          "position": "y < 109",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_pigmen_den.png"
-      },
-      {
-        "condition": {
-          "position": "y < 130",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_lapis_quarry.png"
-      },
-      {
-        "condition": {
-          "position": "y < 170 && z < 54",
-          "condition": "position"
-        },
-        "image": "https://api.dediamondpro.dev/skyguide/medium/deep_caverns_gunpowder_mines.png"
-      }
-    ],
     "topX": -86,
     "topY": -68,
     "bottomX": 80,
     "bottomY": 98,
-    "offsetX": -12,
-    "offsetY": -579,
     "pois": [
       {
         "tooltip": [
@@ -4232,166 +4110,6 @@
         },
         "destination": "deep",
         "type": "portal"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 150,
-          "z": 16
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 121,
-          "z": 16
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 101,
-          "z": 18
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 66,
-          "z": 16
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 38,
-          "z": 16
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/8652a06f7b99e4822b495ba9b6089d4d5151e83bed956a7cccb847ea46a25725",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<aqua>Lift Operator</aqua>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 46,
-          "y": 13,
-          "z": 16
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/43ac21b653a27632dbc8373c6e6fba5b8c97b7ecbfef2d793630d149b116ba81",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Walter",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 19,
-          "y": 156,
-          "z": -36
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/6b20b23c1aa2be0270f016b4c90d6ee6b8330a17cfef87869d6ad60b2ffbf3b5",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "<light_purple>Rhys</light_purple>",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 32,
-          "y": 12,
-          "z": 15
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/9503c00890326605067ff16fffbc2d0502251b3680c1acc1d68cd3d064d0577",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Redstone Miner",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": 25,
-          "y": 104,
-          "z": 17
-        },
-        "type": "npc"
-      },
-      {
-        "texture": "http://textures.minecraft.net/texture/bfaaf5de0d25ae26b287a2ba51961b968a3add8bbc2472e97a76fdc68ce41f78",
-        "link": "https://hypixelskyblock.minecraft.wiki/w/$name",
-        "name": "Lapis Miner",
-        "tooltip": [
-          "$name",
-          "",
-          "<gray><bold>Click to view wiki!</bold></gray>"
-        ],
-        "position": {
-          "x": -10,
-          "y": 120,
-          "z": 36
-        },
-        "type": "npc"
       }
     ]
   },
