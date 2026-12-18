@@ -1,0 +1,8 @@
+{
+  "family": "ethologist",
+  "tiers": [
+    "item:hunter_talisman",
+    "item:hunter_ring",
+    "item:ethologist_artifact"
+  ]
+}

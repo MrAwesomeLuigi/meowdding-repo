@@ -1,7 +1,8 @@
 {
   "family": "bait",
   "tiers": [
+    "item:bait_talisman",
     "item:bait_ring",
-    "item:spiked_atrocity"
+    "item:bait_artifact"
   ]
 }

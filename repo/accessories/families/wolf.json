@@ -2,6 +2,7 @@
   "family": "wolf",
   "tiers": [
     "item:wolf_talisman",
-    "item:wolf_ring"
+    "item:wolf_ring",
+    "item:wolf_artifact"
   ]
 }

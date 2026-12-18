@@ -1,4 +1,10 @@
 {
   "family": "fish_affinity",
-  "tiers": "item:fish_affinity_talisman"
+  "tiers": [
+    "item:fish_affinity_talisman",
+    "item:fish_affinity_ring",
+    "item:fish_affinity_artifact",
+    "item:fish_affinity_relic",
+    "item:fish_affinity_heirloom"
+  ]
 }

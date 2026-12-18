@@ -1,0 +1,8 @@
+{
+  "family": "spiked",
+  "tiers": [
+    "item:spiked_talisman",
+    "item:spiked_ring",
+    "item:spiked_atrocity"
+  ]
+}
