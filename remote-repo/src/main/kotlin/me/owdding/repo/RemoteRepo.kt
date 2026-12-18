@@ -31,12 +31,14 @@ object RemoteRepo {
     private var isInitialized = false
     var forceBackupRepo: Boolean = false
     var forceLocalRepo: Boolean = false
+    private val hashes = mutableMapOf<String, String>()
 
     fun initialize(cacheDirectory: Path, version: String = "main", callback: () -> Unit) {
         if (isInitialized) return
         RemoteRepoLogger.info("Initializing remote repo!")
         RemoteRepo.cacheDirectory = cacheDirectory
         RemoteRepo.version = version.takeUnless { it == "main" }
+        hashes.clear()
 
         if (forceLocalRepo) {
             RemoteRepoLogger.info("Forcing local repo, skipping remote check and backup fallback!")
@@ -79,6 +81,8 @@ object RemoteRepo {
     }
     fun getFileContentAsJson(file: String) = getFileContent("${file.removeSuffix(".json")}.json")?.let { gson.fromJson(it, JsonElement::class.java) }
 
+    fun getLoadedHash(file: String): String? = hashes[file]
+
     private fun HttpClient.downloadOrUpdate(remoteHash: String) {
         cacheDirectory.createDirectories()
 
@@ -101,7 +105,10 @@ object RemoteRepo {
 
                 val path = cacheDirectory.resolve(key)
                 val realHash = if (path.exists()) Hashing.sha256().hashBytes(path.toFile().readBytes()).toString() else null
-                if (storedHash == expectedHash && realHash == expectedHash) return@forEach
+                if (storedHash == expectedHash && realHash == expectedHash) {
+                    hashes[key] = expectedHash
+                    return@forEach
+                }
             }
             cacheDirectory.resolve(key)
             RemoteRepoLogger.debug("Downloading $key!")
@@ -110,6 +117,7 @@ object RemoteRepo {
                 loadBackupRepo()
                 return
             }
+            hashes[key] = expectedHash
         }
 
         cache["index.json"] = remoteIndex.toString()
@@ -144,11 +152,13 @@ object RemoteRepo {
     private fun loadBackupRepo() {
         cacheDirectory.deleteRecursively()
         cacheDirectory.createDirectories()
+        hashes.clear()
         fun error(): Nothing = error("Failed to restore backup repo!")
         val indexData = getFromBackup("index.json") ?: error()
         val index = indexData.toString(Charsets.UTF_8).toJsonObject()
 
-        index.entrySet().forEach { (key) ->
+        index.entrySet().forEach { (key, value) ->
+            hashes[key] = value.toString()
             cacheDirectory.resolve(key).createParentDirectories().writeBytes(getFromBackup(key) ?: error(), StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING)
         }
         cacheDirectory.resolve("index.json").writeBytes(indexData)
