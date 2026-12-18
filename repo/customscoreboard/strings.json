@@ -1,9 +1,10 @@
 {
-    "EventMagmaBoss.healthBarRegex": "[\\d.]+[kM]?/10M❤",
-    "UnknownLinesHandler.brokenLinesRegexes": [
-      "^Traveling Zoo .*",
-      "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
-      " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?"
-    ],
-    "BroodmotherEvent.broodmotherRegex": " ?Broodmother: (?<state>.*)"
+  "EventMagmaBoss.healthBarRegex": "[\\d.]+[kM]?/10M❤",
+  "UnknownLinesHandler.brokenLinesRegexes": [
+    "^Traveling Zoo .*",
+    "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
+    " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?"
+  ],
+  "BroodmotherEvent.broodmotherRegex": " ?Broodmother: (?<state>.*)",
+  "AreaElement.gardenPlotComponentRegex": "\\s*(?:Plot -.+|Locked)"
 }
