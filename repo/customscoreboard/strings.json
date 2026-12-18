@@ -3,7 +3,8 @@
   "UnknownLinesHandler.brokenLinesRegexes": [
     "^Traveling Zoo .*",
     "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
-    " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?"
+    " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?",
+    "Waiting on party leader!"
   ],
   "BroodmotherEvent.broodmotherRegex": " ?Broodmother: (?<state>.*)",
   "AreaElement.gardenPlotComponentRegex": "\\s*(?:Plot -.+|Locked)"
